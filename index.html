@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bitcoin - Mata Uang Digital Masa Depan</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="nav-logo">
+                    <img src="https://private-us-east-1.manuscdn.com/sessionFile/MfeoGuNWd09mCdomytRau9/sandbox/7SJ35k9IeSSkdGv9yCy5Kj_1750660102715_na1fn_L2hvbWUvdWJ1bnR1L2ltYWdlcy9iaXRjb2luX2xvZ28.png?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9wcml2YXRlLXVzLWVhc3QtMS5tYW51c2Nkbi5jb20vc2Vzc2lvbkZpbGUvTWZlb0d1TldkMDltQ2RvbXl0UmF1OS9zYW5kYm94LzdTSjM1azlJZVNTa2RHdjl5Q3k1S2pfMTc1MDY2MDEwMjcxNV9uYTFmbl9MMmh2YldVdmRXSjFiblIxTDJsdFlXZGxjeTlpYVhSamIybHVYMnh2WjI4LnBuZyIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc2NzIyNTYwMH19fV19&Key-Pair-Id=K2HSFNDJXOU9YS&Signature=egaG4ypLXnXvOk05ZxPlFXBN0~rmGiylyJVnDEcP4aBKkwTJuqB9OHaV99v-bNo4MUVJPPdKCSZuHX3uJMmmfVEj~SDpbqTrphptZCJjzbam57RPVoML1FcJcC-EPTqOslp0uSHKdnewnpfa6DRyMcj8GVbnX8EMYuy1jrsT3n2quwKEcK-CO7FVEYIH8eYAvf0ljS4-lBudGecD-cCGzcbAB7IUKEE75FR0Zo16E6garfEnGXIMOedH-tV6bO86a2lRyN2qMsCOhatWFBt5I9LnzyPV-jVv7lF7WF3c-i3QjmNj-q0l22uiz78UBWQqhUUnNx-OUMeZaXhoO4UkGQ__" alt="Bitcoin Logo" class="logo-img">
+                    <span class="logo-text">Bitcoin</span>
+                </div>
+                <ul class="nav-menu">
+                    <li class="nav-item">
+                        <a href="#home" class="nav-link">Beranda</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#about" class="nav-link">Tentang Bitcoin</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#how-it-works" class="nav-link">Cara Kerja</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#history" class="nav-link">Sejarah</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#future" class="nav-link">Masa Depan</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#price" class="nav-link">Harga</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#faq" class="nav-link">FAQ</a>
+                    </li>
+                </ul>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    Memahami <span class="highlight">Bitcoin</span><br>
+                    Mata Uang Digital Masa Depan
+                </h1>
+                <p class="hero-description">
+                    Bitcoin adalah mata uang digital terdesentralisasi yang menggunakan teknologi blockchain 
+                    untuk memungkinkan transaksi peer-to-peer tanpa memerlukan perantara.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#about" class="btn btn-primary">Pelajari Lebih Lanjut</a>
+                    <a href="#how-it-works" class="btn btn-secondary">Cara Kerja</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="https://private-us-east-1.manuscdn.com/sessionFile/MfeoGuNWd09mCdomytRau9/sandbox/7SJ35k9IeSSkdGv9yCy5Kj_1750660102715_na1fn_L2hvbWUvdWJ1bnR1L2ltYWdlcy9iaXRjb2luX2NvaW4.jpg?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9wcml2YXRlLXVzLWVhc3QtMS5tYW51c2Nkbi5jb20vc2Vzc2lvbkZpbGUvTWZlb0d1TldkMDltQ2RvbXl0UmF1OS9zYW5kYm94LzdTSjM1azlJZVNTa2RHdjl5Q3k1S2pfMTc1MDY2MDEwMjcxNV9uYTFmbl9MMmh2YldVdmRXSjFiblIxTDJsdFlXZGxjeTlpYVhSamIybHVYMk52YVc0LmpwZyIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc2NzIyNTYwMH19fV19&Key-Pair-Id=K2HSFNDJXOU9YS&Signature=lIg03jYSlG0a43jLwKJG2CP2NMl1ZlCBfAiQ~EgfzllIUgFGA3HQ2K5skB-RtAXYv2PsnyIjhOT70N8Ub5-7kd3uMP5Bg0HAnKRGkZFz7SFtBo-wYUAXYpLuwgAasrzfbp2I4ZpPjRV1gr~9EQrOewP0UCGbUCOwz0shTMpyMSouZj9vHxptXdsTaUuYuAeLShbX6fx0cNvJFAYtM677NTL6lct5r6GVgnIvhu0NPk~47GuIrp7hicAQqQMMMNI-zq-WmQf7t7bn8EQ~a2LbftQTGuB5WFGLwE~xWV3JN~S7EcUBAEhAEd1TLjRP1eCVoIiX3F4O~8-gEmAbzh22bQ__" alt="Bitcoin" class="hero-img">
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Apa itu Bitcoin?</h2>
+                <p class="section-subtitle">Mengenal mata uang digital revolusioner</p>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>
+                        Bitcoin adalah sebuah uang elektronik yang dibuat pada tahun 2009 oleh Satoshi Nakamoto. 
+                        Ini adalah mata uang digital terdesentralisasi yang menggunakan kriptografi untuk keamanan.
+                    </p>
+                    <p>
+                        Tidak seperti mata uang tradisional, Bitcoin tidak dikendalikan oleh pemerintah atau 
+                        lembaga keuangan mana pun. Semua transaksi dicatat dalam database terdistribusi yang 
+                        disebut blockchain.
+                    </p>
+                    <div class="features">
+                        <div class="feature">
+                            <i class="fas fa-shield-alt"></i>
+                            <h3>Keamanan Tinggi</h3>
+                            <p>Menggunakan kriptografi canggih untuk melindungi transaksi</p>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-globe"></i>
+                            <h3>Global</h3>
+                            <p>Dapat digunakan di seluruh dunia tanpa batasan geografis</p>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-users"></i>
+                            <h3>Terdesentralisasi</h3>
+                            <p>Tidak dikontrol oleh satu entitas atau pemerintah</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section id="how-it-works" class="how-it-works">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Cara Kerja Bitcoin</h2>
+                <p class="section-subtitle">Memahami teknologi di balik Bitcoin</p>
+            </div>
+            <div class="blockchain-explanation">
+                <div class="blockchain-image">
+                    <img src="https://private-us-east-1.manuscdn.com/sessionFile/MfeoGuNWd09mCdomytRau9/sandbox/7SJ35k9IeSSkdGv9yCy5Kj_1750660102715_na1fn_L2hvbWUvdWJ1bnR1L2ltYWdlcy9iaXRjb2luX2Jsb2NrY2hhaW4.jpg?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9wcml2YXRlLXVzLWVhc3QtMS5tYW51c2Nkbi5jb20vc2Vzc2lvbkZpbGUvTWZlb0d1TldkMDltQ2RvbXl0UmF1OS9zYW5kYm94LzdTSjM1azlJZVNTa2RHdjl5Q3k1S2pfMTc1MDY2MDEwMjcxNV9uYTFmbl9MMmh2YldVdmRXSjFiblIxTDJsdFlXZGxjeTlpYVhSamIybHVYMkpzYjJOclkyaGhhVzQuanBnIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzY3MjI1NjAwfX19XX0_&Key-Pair-Id=K2HSFNDJXOU9YS&Signature=dY~GuUVfWxb8ykcuRVladEKM8r5VMqrLL~WRIDVIokk~ZKnU3RPnAKA9gXo3CnHBkXkdjOcRPhjz9AUXvzpnJ22ErlQIrZz1OZFK7yZLN~~FmhDbaIIqqSMdnzDjcTpNiG653HuA7lNfUtWY2f4ecyHssyMd86qbCnKm5HOtqHK5PInZCRZzmjYWMaNp9LJy5JhUc~Tk-k-Iew05fQflyOvp-blrFsCAnmoS0KVc4DoKBnlIYTHqSX9-Ukv7JMFm~7NYgBz1IvTgTV-Uu6wdgyHgUZ2a~mAMkWgiyLgggjTpBsZ~T6EjTTouvAvKDvJzvbz0wJv4xuhmQwnmtO-Fiw__" alt="Blockchain" class="blockchain-img">
+                </div>
+                <div class="blockchain-text">
+                    <h3>Teknologi Blockchain</h3>
+                    <p>
+                        Bitcoin beroperasi menggunakan teknologi blockchain, sebuah buku besar digital 
+                        terdistribusi yang mencatat semua transaksi. Setiap transaksi diverifikasi dan 
+                        ditambahkan ke 'blok' baru, yang kemudian dihubungkan ke blok sebelumnya, 
+                        membentuk 'rantai' blok.
+                    </p>
+                    <div class="process-steps">
+                        <div class="step">
+                            <div class="step-number">1</div>
+                            <div class="step-content">
+                                <h4>Transaksi Dimulai</h4>
+                                <p>Pengguna mengirim Bitcoin ke alamat lain</p>
+                            </div>
+                        </div>
+                        <div class="step">
+                            <div class="step-number">2</div>
+                            <div class="step-content">
+                                <h4>Verifikasi</h4>
+                                <p>Jaringan memverifikasi transaksi menggunakan Proof-of-Work</p>
+                            </div>
+                        </div>
+                        <div class="step">
+                            <div class="step-number">3</div>
+                            <div class="step-content">
+                                <h4>Ditambahkan ke Blockchain</h4>
+                                <p>Transaksi yang valid ditambahkan ke blok baru</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pros and Cons Section -->
+    <section id="pros-cons" class="pros-cons">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Kelebihan & Kekurangan Bitcoin</h2>
+                <p class="section-subtitle">Memahami sisi positif dan negatif Bitcoin</p>
+            </div>
+            <div class="pros-cons-content">
+                <div class="pros">
+                    <h3><i class="fas fa-thumbs-up"></i> Kelebihan</h3>
+                    <ul class="pros-list">
+                        <li><i class="fas fa-check"></i> Desentralisasi - tidak dikontrol pemerintah</li>
+                        <li><i class="fas fa-check"></i> Transparansi - semua transaksi tercatat publik</li>
+                        <li><i class="fas fa-check"></i> Keamanan tinggi dengan kriptografi</li>
+                        <li><i class="fas fa-check"></i> Biaya transaksi rendah</li>
+                        <li><i class="fas fa-check"></i> Aksesibilitas global</li>
+                        <li><i class="fas fa-check"></i> Likuiditas tinggi</li>
+                    </ul>
+                </div>
+                <div class="cons">
+                    <h3><i class="fas fa-thumbs-down"></i> Kekurangan</h3>
+                    <ul class="cons-list">
+                        <li><i class="fas fa-times"></i> Volatilitas harga yang tinggi</li>
+                        
+                        <li><i class="fas fa-times"></i> Keterbatasan skalabilitas</li>
+                        
+                        <li><i class="fas fa-times"></i> Risiko kehilangan kunci pribadi</li>
+                  
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- History Section -->
+    <section id="history" class="history">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Sejarah Keuangan Bitcoin</h2>
+                <p class="section-subtitle">Perjalanan Bitcoin dari nol hingga menjadi aset digital terbesar</p>
+            </div>
+            <div class="history-content">
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-year">2009</div>
+                        <div class="timeline-content">
+                            <h3>Kelahiran Bitcoin</h3>
+                            <p>Satoshi Nakamoto merilis perangkat lunak Bitcoin. Harga awal hampir tidak bernilai, sekitar $0.0009.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-year">2010</div>
+                        <div class="timeline-content">
+                            <h3>Pizza Day</h3>
+                            <p>Laszlo Hanyecz membeli dua pizza seharga 10.000 BTC, menandai transaksi komersial pertama Bitcoin.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-year">2013</div>
+                        <div class="timeline-content">
+                            <h3>Lonjakan Pertama</h3>
+                            <p>Bitcoin mencapai $1.000 untuk pertama kalinya, menarik perhatian media global.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-year">2017</div>
+                        <div class="timeline-content">
+                            <h3>Bull Run Besar</h3>
+                            <p>Harga Bitcoin melonjak dari kurang dari $1.000 menjadi hampir $20.000 dalam satu tahun.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-year">2021</div>
+                        <div class="timeline-content">
+                            <h3>Adopsi Institusional</h3>
+                            <p>Bitcoin mencapai ATH di atas $60.000 dengan dukungan institusi besar seperti Tesla dan MicroStrategy.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-year">2024-2025</div>
+                        <div class="timeline-content">
+                            <h3>Era ETF</h3>
+                            <p>Peluncuran Bitcoin ETF membuka akses investasi yang lebih luas untuk investor tradisional.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Future Section -->
+    <section id="future" class="future">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Proyeksi Masa Depan Bitcoin</h2>
+                <p class="section-subtitle">Potensi dan prediksi Bitcoin di masa mendatang</p>
+            </div>
+            <div class="future-content">
+                <div class="future-factors">
+                    <div class="factor">
+                        <i class="fas fa-building"></i>
+                        <h3>Adopsi Institusional</h3>
+                        <p>Semakin banyak institusi keuangan besar yang mengintegrasikan Bitcoin ke dalam portofolio mereka.</p>
+                    </div>
+                    <div class="factor">
+                        <i class="fas fa-globe-americas"></i>
+                        <h3>Penerimaan Global</h3>
+                        <p>Bitcoin terus mendapatkan penerimaan sebagai alat pembayaran dan penyimpan nilai di berbagai negara.</p>
+                    </div>
+                    <div class="factor">
+                        <i class="fas fa-cogs"></i>
+                        <h3>Inovasi Teknologi</h3>
+                        <p>Pengembangan berkelanjutan seperti Lightning Network meningkatkan efisiensi dan skalabilitas.</p>
+                    </div>
+                    <div class="factor">
+                        <i class="fas fa-coins"></i>
+                        <h3>Emas Digital</h3>
+                        <p>Bitcoin semakin dipandang sebagai aset lindung nilai terhadap inflasi dan ketidakpastian ekonomi.</p>
+                    </div>
+                </div>
+                <div class="predictions">
+                    <h3>Prediksi Harga</h3>
+                    <div class="prediction-cards">
+                        <div class="prediction-card">
+                            <h4>2025</h4>
+                            <p class="price">$160K - $250K</p>
+                            <p class="description">Didorong oleh adopsi ETF dan halving Bitcoin</p>
+                        </div>
+                        <div class="prediction-card">
+                            <h4>2030</h4>
+                            <p class="price">$500K+</p>
+                            <p class="description">Adopsi massal dan penggunaan sebagai reserve asset</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Price Section -->
+    <section id="price" class="price-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Harga Bitcoin Real-time</h2>
+                <p class="section-subtitle">Pantau pergerakan harga Bitcoin secara langsung</p>
+            </div>
+            <div class="price-content">
+                <div class="price-display">
+                    <div class="current-price">
+                        <h3>Harga Saat Ini</h3>
+                        <div class="price-value" id="bitcoin-price">Loading...</div>
+                        <div class="price-change" id="price-change">Loading...</div>
+                        <div class="last-updated" id="last-updated">Loading...</div>
+                    </div>
+                    <div class="price-stats">
+                        <div class="stat">
+                            <span class="stat-label">Market Cap</span>
+                            <span class="stat-value" id="market-cap">Loading...</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-label">24h Volume</span>
+                            <span class="stat-value" id="volume-24h">Loading...</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-label">Circulating Supply</span>
+                            <span class="stat-value" id="circulating-supply">19.8M BTC</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="chart-container">
+                    <canvas id="bitcoin-chart"></canvas>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="faq">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Pertanyaan yang Sering Diajukan</h2>
+                <p class="section-subtitle">Jawaban untuk pertanyaan umum tentang Bitcoin</p>
+            </div>
+            <div class="faq-content">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Apakah Bitcoin legal di Indonesia?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Bitcoin legal sebagai aset digital di Indonesia dan dapat diperdagangkan di bursa yang terdaftar di Bappebti. Namun, Bitcoin tidak dapat digunakan sebagai alat pembayaran.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Bagaimana cara membeli Bitcoin?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Anda dapat membeli Bitcoin melalui exchange cryptocurrency yang terdaftar seperti Indodax, Tokocrypto, atau platform lainnya yang telah mendapat izin dari Bappebti.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Apakah Bitcoin aman?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Bitcoin menggunakan teknologi kriptografi yang sangat aman. Namun, keamanan juga tergantung pada cara Anda menyimpan dan mengelola Bitcoin Anda.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Berapa jumlah maksimal Bitcoin?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Jumlah maksimal Bitcoin yang akan pernah ada adalah 21 juta BTC. Saat ini sudah ada sekitar 19 juta BTC yang beredar.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <img src="images/bitcoin_logo.png" alt="Bitcoin Logo" class="footer-logo-img">
+                    <span>Bitcoin</span>
+                </div>
+                <div class="footer-text">
+                    <p>&copy; 2024 Website Bitcoin. Dibuat untuk tujuan edukasi.</p>
+                </div>
+                <div class="footer-social">
+                    <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-facebook"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
